@@ -4,67 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="css/fromscratch.css" rel="stylesheet">
-    <title>Penix Fan Page</title>
+    <title>Michael Penix Jr.</title>
 </head>
-<body id="top">
+<body>
 
-    <!-- Block 1: heading and navigation -->
-    <div class="hero">
-        <h1>Michael Penix Jr.: A Fan Page</h1>
-        <p>Unofficial, made for a class project</p>
-        <p class="nav">
-            <a href="index.html">My professional site</a>
-            <a href="webapp.html">Play the No Picks game</a>
-            <a href="#stats">Jump to the chart</a>
+    <div id="top">
+        <h1>Michael Penix Jr.</h1>
+        <p>
+            <a href="index.html">My site</a> |
+            <a href="webapp.html">Game</a> |
+            <a href="#chart">Chart</a>
         </p>
     </div>
 
-    <!-- Block 2: the story -->
-    <div class="card">
-        <img src="images/football.svg" alt="Drawing of a football on a field">
-        <h2>The road so far</h2>
-        <!-- ordered list with unordered lists inside -->
+    <div>
+        <img src="images/football.svg" alt="Football on a field">
         <ol>
-            <li>Tampa Bay Technical High School (Florida)</li>
-            <li>Indiana University
+            <li>College
                 <ul>
-                    <li>Came back from knee injuries</li>
-                    <li>Second-team All-Big Ten in 2020</li>
+                    <li>Indiana</li>
+                    <li>Washington</li>
                 </ul>
             </li>
-            <li>University of Washington
+            <li>NFL
                 <ul>
-                    <li>Won the 2023 Maxwell Award</li>
-                    <li>Finished second for the Heisman Trophy</li>
-                </ul>
-            </li>
-            <li>Atlanta Falcons
-                <ul>
-                    <li>Picked 8th overall in the 2024 NFL Draft</li>
-                    <li>Wears number 9</li>
+                    <li>Atlanta Falcons</li>
                 </ul>
             </li>
         </ol>
-        <p>After throwing four interceptions against Tampa Bay on November 1, 2026, he said:</p>
-        <blockquote>"I ain't never throw 4 picks in a game."<br>"Man, I'm gonna shake back. I promise you that I will."</blockquote>
-    </div>
-
-    <!-- Block 3: video -->
-    <div class="card">
-        <h2>Watch: first NFL start</h2>
         <iframe class="video" src="https://www.youtube.com/embed/L_3fSu2CQQM"
-            title="Michael Penix Jr highlights from his first NFL start"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            title="Michael Penix Jr highlights"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
 
-    <!-- Block 4: live Tableau chart. "stats" is the on-page anchor target -->
-    <div class="card" id="stats">
-        <h2>NFL quarterback ratings by season</h2>
-        <p>Click a dot or bar to see the quarterbacks. Chart by Andy Kriebel on Tableau Public.</p>
+    <div id="chart">
+        <h2>NFL Quarterback Ratings</h2>
         <iframe class="chart"
             src="https://public.tableau.com/views/NFLQuarterbackRatingsDistribution/QBR?:embed=y&amp;:showVizHome=no"
-            title="Interactive Tableau chart of NFL quarterback ratings"></iframe>
+            title="Interactive Tableau chart"></iframe>
         <p><a href="#top">Back to top</a></p>
     </div>
 
