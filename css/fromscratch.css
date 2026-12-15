@@ -1,45 +1,22 @@
 body {
-    margin: 0;
-    padding: 0 16px 32px;
-    background-color: #111418;   /* custom background color */
-    color: #1c1c1c;
-    font-family: Verdana, Geneva, sans-serif;
-    line-height: 1.6;
+    background-color: #111418;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+div {
+    max-width: 700px;
+    margin: 16px auto;
+    padding: 16px;
+    background-color: white;
+    color: black;
 }
 h1, h2 {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Georgia, serif;
     color: #a71930;
 }
-.hero, .card {
-    box-sizing: border-box;
-    max-width: 860px;
-    margin: 24px auto;
-    padding: 24px;
-    border-radius: 10px;
-    background-color: #ffffff;
-}
-.hero {
-    text-align: center;
-    border-bottom: 8px solid #a71930;
-}
-.nav a {
-    display: inline-block;
-    margin: 4px;
-    padding: 8px 14px;
-    border-radius: 6px;
-    background-color: #a71930;
-    color: #ffffff;
-    text-decoration: none;
-}
 a { color: #a71930; }
-img { display: block; width: 100%; max-width: 420px; margin: 0 auto; }
-blockquote {
-    margin: 0;
-    padding-left: 16px;
-    border-left: 4px solid #a71930;
-    font-family: Georgia, serif;
-    font-size: 1.2rem;
-}
-iframe { display: block; width: 100%; border: 0; }
+ol { display: inline-block; text-align: left; }
+img { display: block; margin: auto; max-width: 100%; }
+iframe { width: 100%; border: 0; }
 .video { aspect-ratio: 16 / 9; }
 .chart { height: 640px; }
